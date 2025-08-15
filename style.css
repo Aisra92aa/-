@@ -1,0 +1,19 @@
+body {
+  
+  font-family: 'Tajawal', sans-serif;
+ 
+  font-family: Arial, sans-serif;
+   
+ 
+}
+
+.hero {
+  height: 60vh;
+  background: url('image/R.jpg') center/cover no-repeat;
+}
+img
+{
+  width: 200px; 
+  height: 200px;
+
+}
